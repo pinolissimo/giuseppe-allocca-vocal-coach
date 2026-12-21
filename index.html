@@ -6,18 +6,18 @@
 <title>Giuseppe Allocca — Vocal Coach in formazione VEM | Canto e voce professionale a Sitges, Barcellona e online</title>
 <meta name="description" content="Percorso di vocal coaching con Giuseppe Allocca (Pino), cantante e vocal coach in formazione con metodo VEM (certificazione prevista settembre 2027). Lezioni di canto e voce parlata online in italiano e spagnolo, a Sitges e Barcellona. Prenota una call conoscitiva gratuita.">
 <meta name="robots" content="index,follow">
-<meta name="theme-color" content="#0d2b2e">
+<meta name="theme-color" content="#071416">
 <link rel="canonical" href="https://pinolissimo.github.io/giuseppe-allocca-vocal-coach/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
 <meta property="og:title" content="Giuseppe Allocca — Vocal Coach in formazione VEM">
-<meta property="og:description" content="Trova la tua voce vera: canto, voce professionale e comunicazione. Online in italiano e spagnolo, Sitges e Barcellona.">
+<meta property="og:description" content="La tua voce è già lì. Impariamo a farla uscire. Canto, voce professionale e comunicazione, online in italiano e spagnolo.">
 <meta property="og:image" content="assets/hero-960.svg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="assets/icon-192.svg" sizes="192x192" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/icon-192.svg">
-<link rel="preload" as="image" href="assets/hero-960.svg" imagesrcset="assets/hero-640.svg 640w, assets/hero-960.svg 960w, assets/hero-1600.svg 1600w" imagesizes="(max-width:768px) 100vw, 55vw" fetchpriority="high">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preload" as="image" href="assets/hero-960.svg" imagesrcset="assets/hero-640.svg 640w, assets/hero-960.svg 960w, assets/hero-1600.svg 1600w" imagesizes="100vw" fetchpriority="high">
 <link rel="stylesheet" href="css/style.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Giuseppe Allocca","alternateName":"Pino Allocca","jobTitle":"Vocal coach in formazione (metodo VEM)","description":"Cantante e vocal coach in formazione VEM, certificazione prevista settembre 2027. Lezioni di canto e voce professionale online in italiano e spagnolo.","email":"info@visualdesignstudio.es","url":"https://pinolissimo.github.io/giuseppe-allocca-vocal-coach/","address":{"@type":"PostalAddress","addressLocality":"Sitges","addressRegion":"Barcellona","addressCountry":"ES"},"knowsLanguage":["it","es","en"]}
@@ -25,129 +25,233 @@
 </head>
 <body>
 <a class="skip" href="#main">Vai al contenuto</a>
-<header class="site-header">
-  <a class="brand" href="#top" aria-label="Giuseppe Allocca vocal coach, torna su"><span class="brand-mark" aria-hidden="true">♪</span> Giuseppe Allocca</a>
-  <nav aria-label="Navigazione principale">
-    <a href="#metodo">Metodo</a><a href="#servizi">Servizi</a><a href="#chi-sono">Chi sono</a><a href="#faq">FAQ</a>
-    <a class="btn btn-small" href="#prenota">Call gratuita</a>
+<div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+<div class="glow" id="glow" aria-hidden="true"></div>
+
+<header class="nav-wrap">
+  <nav class="nav" aria-label="Navigazione principale">
+    <a class="brand" href="#top" aria-label="Giuseppe Allocca vocal coach, torna su">
+      <span class="brand-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      <span>Giuseppe&nbsp;Allocca<small>vocal coach · VEM in formazione</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="#metodo">Metodo</a><a href="#servizi">Servizi</a><a href="#chi-sono">Chi sono</a><a href="#faq">FAQ</a>
+    </div>
+    <a class="btn btn-nav" href="#prenota">Call gratuita <span aria-hidden="true">↗</span></a>
   </nav>
 </header>
+
 <main id="main">
+<!-- HERO -->
 <section class="hero" id="top">
-  <div class="hero-copy">
-    <p class="eyebrow">Vocal coaching · Canto · Voce professionale</p>
-    <h1>La tua voce è già lì.<br><em>Impariamo a farla uscire.</em></h1>
-    <p class="lead">Sono Giuseppe Allocca, Pino. Cantante e <strong>vocal coach in formazione con il metodo VEM</strong> — percorso di certificazione in corso, conclusione prevista a settembre 2027. Ti accompagno a cantare e parlare con più libertà, sicurezza e verità.</p>
-    <div class="cta-row">
-      <a class="btn" href="#prenota">Prenota la call conoscitiva gratuita</a>
-      <a class="btn btn-ghost" href="#metodo">Scopri il percorso</a>
+  <div class="hero-bg" aria-hidden="true">
+    <img src="assets/hero-960.svg" srcset="assets/hero-640.svg 640w, assets/hero-960.svg 960w, assets/hero-1600.svg 1600w" sizes="100vw" width="1600" height="1000" alt="" fetchpriority="high" decoding="async" id="hero-img">
+    <div class="hero-shade"></div>
+    <div class="orb orb-a"></div><div class="orb orb-b"></div>
+  </div>
+  <div class="hero-inner">
+    <p class="eyebrow reveal"><span class="dot"></span> Vocal coaching · Canto · Voce professionale</p>
+    <h1 class="reveal">La tua voce<br>è <em>già lì.</em><br><span class="h1-line2">Impariamo a<br>farla <em>uscire.</em></span></h1>
+    <p class="lead reveal">Sono <strong>Giuseppe Allocca, Pino</strong> — cantante e <strong>vocal coach in formazione con il metodo VEM</strong>, certificazione prevista a settembre 2027. Ti accompagno a cantare e parlare con più libertà, sicurezza e verità.</p>
+    <div class="cta-row reveal">
+      <a class="btn btn-big magnetic" href="#prenota">Prenota la call gratuita <span aria-hidden="true">→</span></a>
+      <a class="btn btn-glass magnetic" href="#metodo">Scopri il percorso</a>
     </div>
-    <ul class="trust">
-      <li>Online in italiano e spagnolo</li><li>Sitges · Barcellona</li><li>Prima call senza impegno</li>
+    <ul class="trust reveal">
+      <li>Online IT / ES</li><li>Sitges · Barcellona</li><li>Prima call senza impegno</li>
     </ul>
   </div>
-  <figure class="hero-media">
-    <img src="assets/hero-960.svg" srcset="assets/hero-640.svg 640w, assets/hero-960.svg 960w, assets/hero-1600.svg 1600w" sizes="(max-width:768px) 100vw, 55vw" width="960" height="600" alt="Giuseppe Allocca canta in uno studio vocale professionale davanti a un microfono a condensatore" fetchpriority="high" decoding="async">
-    <figcaption>Immagine generata con AI a partire da una foto di Pino.</figcaption>
-  </figure>
+  <div class="hero-foot" aria-hidden="true">
+    <div class="wave" id="wave"></div>
+    <span class="scroll-hint">Scorri</span>
+  </div>
+  <p class="hero-credit">Immagine generata con AI da una foto reale di Pino</p>
 </section>
 
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee-track">
+  <span>Respiro</span><i>✦</i><span>Risonanza</span><i>✦</i><span>Interpretazione</span><i>✦</i><span>Presenza</span><i>✦</i><span>Libertà vocale</span><i>✦</i><span>Voce vera</span><i>✦</i>
+</div></div>
+
+<!-- PROBLEMI / BENTO -->
 <section class="section" aria-labelledby="problemi">
-  <h2 id="problemi">Ti riconosci in una di queste situazioni?</h2>
-  <div class="cards">
-    <article class="card"><h3>Canti, ma ti blocchi</h3><p>Da solo va bene, davanti a qualcuno la voce si chiude. Lavoriamo su respiro, appoggio e fiducia, senza forzature.</p></article>
-    <article class="card"><h3>La voce ti stanca</h3><p>Insegni, vendi, presenti, lavori al telefono: a fine giornata sei afono. Impari a usare la voce senza consumarla.</p></article>
-    <article class="card"><h3>Non ti piace come suoni</h3><p>Registrazioni e video ti mettono a disagio. Costruiamo un suono tuo, riconoscibile e naturale.</p></article>
+  <div class="sec-head reveal">
+    <p class="eyebrow"><span>01</span> Il punto di partenza</p>
+    <h2 id="problemi">Ti riconosci in una<br>di queste <em>situazioni?</em></h2>
+  </div>
+  <div class="bento">
+    <article class="tile tile-big reveal">
+      <span class="tile-num">01</span>
+      <h3>Canti, ma ti blocchi</h3>
+      <p>Da solo va bene, davanti a qualcuno la voce si chiude. Lavoriamo su respiro, appoggio e fiducia — senza forzature, un passo alla volta.</p>
+      <div class="tile-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </article>
+    <article class="tile reveal">
+      <span class="tile-num">02</span>
+      <h3>La voce ti stanca</h3>
+      <p>Insegni, vendi, presenti, vivi di call: a fine giornata sei afono. Impari a usare la voce senza consumarla.</p>
+    </article>
+    <article class="tile reveal">
+      <span class="tile-num">03</span>
+      <h3>Non ti piace come suoni</h3>
+      <p>Registrazioni e video ti mettono a disagio. Costruiamo un suono tuo: riconoscibile, naturale, credibile.</p>
+    </article>
+    <article class="tile tile-gold reveal">
+      <p class="tile-quote">“La voce è identità.<br>Merita <em>cura.</em>”</p>
+      <p class="tile-sign">— Pino</p>
+    </article>
+    <article class="tile tile-stat reveal">
+      <strong><span data-count="20">0</span>+</strong>
+      <p>anni di ascolto e lavoro con le persone nell’assistenza tecnica</p>
+    </article>
+    <article class="tile tile-stat reveal">
+      <strong>IT · ES</strong>
+      <p>lezioni online in italiano e spagnolo, ovunque tu sia</p>
+    </article>
   </div>
 </section>
 
-<section class="section split" id="metodo" aria-labelledby="metodo-h">
-  <figure><img src="assets/respiro-720.svg" srcset="assets/respiro-720.svg 720w, assets/respiro-1200.svg 1200w" sizes="(max-width:768px) 100vw, 45vw" width="720" height="540" loading="lazy" decoding="async" alt="Mani appoggiate su petto e diaframma durante un esercizio di respirazione vocale"></figure>
-  <div>
-    <p class="eyebrow">Il metodo</p>
-    <h2 id="metodo-h">Un percorso VEM, detto con onestà</h2>
-    <p>Frequento il percorso di formazione per vocal coach del <strong>metodo VEM</strong>. Non sono ancora certificato: la certificazione è prevista intorno a <strong>settembre 2027</strong>. Quello che ti offro oggi è un percorso serio, in costruzione insieme a te, unendo studio del metodo, esperienza da cantante e anni di lavoro con le persone e la comunicazione.</p>
+<!-- METODO -->
+<section class="section metodo" id="metodo" aria-labelledby="metodo-h">
+  <div class="metodo-media reveal">
+    <figure class="img-frame">
+      <img src="assets/respiro-720.svg" srcset="assets/respiro-720.svg 720w, assets/respiro-1200.svg 1200w" sizes="(max-width:768px) 100vw, 45vw" width="720" height="540" loading="lazy" decoding="async" alt="Mani appoggiate su petto e diaframma durante un esercizio di respirazione vocale">
+    </figure>
+    <div class="badge-float"><strong>VEM</strong><span>formazione in corso<br>certificazione ~set 2027</span></div>
+  </div>
+  <div class="metodo-copy">
+    <p class="eyebrow reveal"><span>02</span> Il metodo</p>
+    <h2 id="metodo-h" class="reveal">Un percorso VEM,<br>detto con <em>onestà</em></h2>
+    <p class="reveal">Frequento il percorso di formazione per vocal coach del <strong>metodo VEM</strong>. Non sono ancora certificato: la certificazione è prevista intorno a <strong>settembre 2027</strong>. Quello che ti offro oggi è un percorso serio, in costruzione insieme a te, unendo studio del metodo, esperienza da cantante e anni di lavoro con le persone e la comunicazione.</p>
     <ul class="check">
-      <li>Ascolto prima di correggere: partiamo dalla tua voce reale</li>
-      <li>Respiro, risonanza, articolazione, interpretazione</li>
-      <li>Esercizi brevi e sostenibili, pensati per la tua giornata</li>
-      <li>Obiettivi chiari e verificabili, senza promesse magiche</li>
+      <li class="reveal"><strong>Ascolto prima di correggere</strong><span>Partiamo dalla tua voce reale, non da un modello.</span></li>
+      <li class="reveal"><strong>Respiro, risonanza, articolazione</strong><span>Le fondamenta tecniche, in ordine e senza ansia.</span></li>
+      <li class="reveal"><strong>Esercizi brevi e sostenibili</strong><span>Pensati per la tua giornata vera, non per una vita ideale.</span></li>
+      <li class="reveal"><strong>Obiettivi chiari e verificabili</strong><span>Nessuna promessa magica: progressi che si ascoltano.</span></li>
     </ul>
   </div>
 </section>
 
+<!-- SERVIZI -->
 <section class="section" id="servizi" aria-labelledby="servizi-h">
-  <p class="eyebrow">Servizi</p>
-  <h2 id="servizi-h">Tre modi per lavorare insieme</h2>
-  <div class="cards">
-    <article class="card service">
-      <img src="assets/microfono-720.svg" srcset="assets/microfono-720.svg 720w, assets/microfono-1200.svg 1200w" sizes="(max-width:768px) 100vw, 33vw" width="720" height="540" loading="lazy" decoding="async" alt="Microfono professionale da studio con filtro antipop">
-      <h3>Canto</h3><p>Per chi canta per passione o si esibisce: intonazione, estensione, timbro, interpretazione e presenza scenica.</p>
-      <p class="price">Prezzo di lancio da definire insieme <span>(placeholder modificabile)</span></p>
+  <div class="sec-head reveal">
+    <p class="eyebrow"><span>03</span> Servizi</p>
+    <h2 id="servizi-h">Tre modi per<br>lavorare <em>insieme</em></h2>
+  </div>
+  <div class="services">
+    <article class="service reveal" data-tilt>
+      <figure><img src="assets/microfono-720.svg" srcset="assets/microfono-720.svg 720w, assets/microfono-1200.svg 1200w" sizes="(max-width:768px) 100vw, 33vw" width="720" height="540" loading="lazy" decoding="async" alt="Microfono professionale da studio con filtro antipop"></figure>
+      <div class="service-body">
+        <span class="service-tag">Per cantanti</span>
+        <h3>Canto</h3>
+        <p>Per chi canta per passione o si esibisce: intonazione, estensione, timbro, interpretazione e presenza scenica.</p>
+        <p class="price">Prezzo di lancio da definire insieme</p>
+        <a class="service-link" href="#prenota">Inizia da qui <span aria-hidden="true">→</span></a>
+      </div>
     </article>
-    <article class="card service">
-      <img src="assets/online-720.svg" srcset="assets/online-720.svg 720w, assets/online-1200.svg 1200w" sizes="(max-width:768px) 100vw, 33vw" width="720" height="540" loading="lazy" decoding="async" alt="Lezione di vocal coaching online con laptop, microfono e cuffie">
-      <h3>Voce professionale</h3><p>Per insegnanti, speaker, venditori e chi vive di call: voce chiara, resistente e credibile, senza affaticamento.</p>
-      <p class="price">Pacchetti individuali o per team <span>(placeholder modificabile)</span></p>
+    <article class="service reveal" data-tilt>
+      <figure><img src="assets/online-720.svg" srcset="assets/online-720.svg 720w, assets/online-1200.svg 1200w" sizes="(max-width:768px) 100vw, 33vw" width="720" height="540" loading="lazy" decoding="async" alt="Lezione di vocal coaching online con laptop, microfono e cuffie"></figure>
+      <div class="service-body">
+        <span class="service-tag">Per professionisti</span>
+        <h3>Voce professionale</h3>
+        <p>Per insegnanti, speaker, venditori e chi vive di call: voce chiara, resistente e credibile, senza affaticamento.</p>
+        <p class="price">Pacchetti individuali o per team</p>
+        <a class="service-link" href="#prenota">Inizia da qui <span aria-hidden="true">→</span></a>
+      </div>
     </article>
-    <article class="card service">
-      <img src="assets/respiro-720.svg" srcset="assets/respiro-720.svg 720w, assets/respiro-1200.svg 1200w" sizes="(max-width:768px) 100vw, 33vw" width="720" height="540" loading="lazy" decoding="async" alt="Esercizio di respirazione e consapevolezza vocale">
-      <h3>Online, ovunque tu sia</h3><p>Lezioni in videochiamata in italiano o spagnolo, con esercizi registrati e piano di pratica settimanale.</p>
-      <p class="price">Prima call conoscitiva gratuita</p>
+    <article class="service reveal" data-tilt>
+      <figure><img src="assets/respiro-720.svg" srcset="assets/respiro-720.svg 720w, assets/respiro-1200.svg 1200w" sizes="(max-width:768px) 100vw, 33vw" width="720" height="540" loading="lazy" decoding="async" alt="Esercizio di respirazione e consapevolezza vocale"></figure>
+      <div class="service-body">
+        <span class="service-tag">Ovunque tu sia</span>
+        <h3>Online, senza confini</h3>
+        <p>Lezioni in videochiamata in italiano o spagnolo, con esercizi registrati e piano di pratica settimanale.</p>
+        <p class="price">Prima call conoscitiva gratuita</p>
+        <a class="service-link" href="#prenota">Inizia da qui <span aria-hidden="true">→</span></a>
+      </div>
     </article>
   </div>
 </section>
 
-<section class="section" aria-labelledby="passi">
-  <h2 id="passi">Come iniziamo, in tre passi</h2>
+<!-- PASSI -->
+<section class="section passi" aria-labelledby="passi-h">
+  <div class="sec-head reveal">
+    <p class="eyebrow"><span>04</span> Il percorso</p>
+    <h2 id="passi-h">Come iniziamo,<br>in <em>tre passi</em></h2>
+  </div>
   <ol class="steps">
-    <li><strong>Call conoscitiva gratuita.</strong> Ci conosciamo, ascolto la tua voce e il tuo obiettivo. Nessun impegno.</li>
-    <li><strong>Piano su misura.</strong> Definiamo frequenza, esercizi e un primo traguardo concreto a 4–6 settimane.</li>
-    <li><strong>Pratica e verifica.</strong> Lezioni, registrazioni di controllo e aggiustamenti. Misuriamo i progressi insieme.</li>
+    <li class="reveal"><span class="step-num">1</span><div><h3>Call conoscitiva gratuita</h3><p>Ci conosciamo, ascolto la tua voce e il tuo obiettivo. Nessun impegno, nessuna vendita forzata.</p></div></li>
+    <li class="reveal"><span class="step-num">2</span><div><h3>Piano su misura</h3><p>Definiamo frequenza, esercizi e un primo traguardo concreto a 4–6 settimane.</p></div></li>
+    <li class="reveal"><span class="step-num">3</span><div><h3>Pratica e verifica</h3><p>Lezioni, registrazioni di controllo e aggiustamenti. Misuriamo i progressi insieme, ascoltandoli.</p></div></li>
   </ol>
 </section>
 
-<section class="section split reverse" id="chi-sono" aria-labelledby="chi-h">
-  <div>
-    <p class="eyebrow">Chi sono</p>
-    <h2 id="chi-h">Tecnica, musica e persone</h2>
-    <p>Ho oltre vent’anni di esperienza nell’assistenza informatica e nel supporto tecnico — anni passati ad ascoltare persone, capire problemi e spiegarli con chiarezza. Da circa tre anni sviluppo anche siti e applicazioni web. La musica e il canto mi accompagnano da sempre: canto come PINO-X e scrivo poesia.</p>
-    <p>Oggi unisco questi mondi nel percorso VEM: rigore tecnico, sensibilità musicale e una convinzione semplice — la voce è identità, e merita cura.</p>
-    <p class="note">Base a Sitges, vicino a Barcellona. Lezioni online in italiano e spagnolo; inglese a livello B2.</p>
+<!-- CHI SONO -->
+<section class="section chi" id="chi-sono" aria-labelledby="chi-h">
+  <div class="chi-copy">
+    <p class="eyebrow reveal"><span>05</span> Chi sono</p>
+    <h2 id="chi-h" class="reveal">Tecnica, musica<br>e <em>persone</em></h2>
+    <p class="reveal">Ho <strong>oltre vent’anni di esperienza nell’assistenza informatica</strong> e nel supporto tecnico — anni passati ad ascoltare persone, capire problemi e spiegarli con chiarezza. Da circa tre anni sviluppo anche siti e applicazioni web.</p>
+    <p class="reveal">La musica e il canto mi accompagnano da sempre: canto come <strong>PINO-X</strong> e scrivo poesia. Oggi unisco questi mondi nel percorso VEM: rigore tecnico, sensibilità musicale e una convinzione semplice.</p>
+    <blockquote class="reveal">La voce è identità,<br>e merita <em>cura.</em></blockquote>
+    <p class="note reveal">Base a Sitges, vicino a Barcellona. Lezioni online in italiano e spagnolo; inglese a livello B2.</p>
   </div>
-  <figure><img src="assets/hero-640.svg" width="640" height="400" loading="lazy" decoding="async" alt="Ritratto di Giuseppe Allocca in studio vocale"></figure>
+  <div class="chi-media reveal">
+    <figure class="img-frame tall"><img src="assets/hero-640.svg" srcset="assets/hero-640.svg 640w, assets/hero-960.svg 960w" sizes="(max-width:768px) 100vw, 40vw" width="640" height="400" loading="lazy" decoding="async" alt="Ritratto di Giuseppe Allocca in studio vocale"></figure>
+    <div class="chi-card">
+      <strong>PINO-X</strong><span>cantante · poeta · tecnico</span>
+      <span class="chi-card-line">Vocal coach in formazione VEM — certificazione prevista settembre 2027</span>
+    </div>
+  </div>
 </section>
 
-<section class="section" id="faq" aria-labelledby="faq-h">
-  <h2 id="faq-h">Domande frequenti</h2>
-  <details><summary>Sei già un vocal coach certificato VEM?</summary><p>No, e preferisco dirtelo chiaro: sono in formazione VEM, con certificazione prevista intorno a settembre 2027. Il percorso che offro è coerente con questo livello e con la mia esperienza da cantante.</p></details>
-  <details><summary>Le lezioni sono online o in presenza?</summary><p>Principalmente online, in italiano e spagnolo. A Sitges e nell’area di Barcellona possiamo valutare incontri in presenza.</p></details>
-  <details><summary>Devo già saper cantare?</summary><p>No. Partiamo da dove sei: principianti assoluti, cantanti amatoriali e professionisti della voce parlata.</p></details>
-  <details><summary>Quanto costa?</summary><p>La prima call conoscitiva è gratuita e senza impegno. I prezzi delle lezioni sono in definizione in questa fase di lancio: ne parliamo in call, in modo trasparente.</p></details>
-  <details><summary>Che attrezzatura serve online?</summary><p>Un computer o telefono con webcam, cuffie e una stanza tranquilla. Se hai un microfono, meglio; altrimenti iniziamo con quello che hai.</p></details>
+<!-- FAQ -->
+<section class="section faq" id="faq" aria-labelledby="faq-h">
+  <div class="sec-head reveal">
+    <p class="eyebrow"><span>06</span> Domande</p>
+    <h2 id="faq-h">Prima di <em>iniziare</em></h2>
+  </div>
+  <div class="faq-list">
+    <details class="reveal"><summary>Sei già un vocal coach certificato VEM?<span aria-hidden="true">+</span></summary><p>No, e preferisco dirtelo chiaro: sono in formazione VEM, con certificazione prevista intorno a settembre 2027. Il percorso che offro è coerente con questo livello e con la mia esperienza da cantante.</p></details>
+    <details class="reveal"><summary>Le lezioni sono online o in presenza?<span aria-hidden="true">+</span></summary><p>Principalmente online, in italiano e spagnolo. A Sitges e nell’area di Barcellona possiamo valutare incontri in presenza.</p></details>
+    <details class="reveal"><summary>Devo già saper cantare?<span aria-hidden="true">+</span></summary><p>No. Partiamo da dove sei: principianti assoluti, cantanti amatoriali e professionisti della voce parlata.</p></details>
+    <details class="reveal"><summary>Quanto costa?<span aria-hidden="true">+</span></summary><p>La prima call conoscitiva è gratuita e senza impegno. I prezzi delle lezioni sono in definizione in questa fase di lancio: ne parliamo in call, in modo trasparente.</p></details>
+    <details class="reveal"><summary>Che attrezzatura serve online?<span aria-hidden="true">+</span></summary><p>Un computer o telefono con webcam, cuffie e una stanza tranquilla. Se hai un microfono, meglio; altrimenti iniziamo con quello che hai.</p></details>
+  </div>
 </section>
 
-<section class="section cta" id="prenota" aria-labelledby="prenota-h">
-  <h2 id="prenota-h">Prenota la tua call conoscitiva gratuita</h2>
-  <p>Raccontami in due righe il tuo obiettivo vocale. Ti rispondo personalmente per fissare giorno e ora.</p>
-  <form id="contact-form" novalidate>
-    <label>Nome <input name="nome" autocomplete="name" required></label>
-    <label>Email <input name="email" type="email" autocomplete="email" required></label>
-    <label>Obiettivo
-      <select name="obiettivo"><option>Canto</option><option>Voce professionale</option><option>Entrambi</option><option>Non lo so ancora</option></select>
-    </label>
-    <label>Messaggio <textarea name="messaggio" rows="4" placeholder="Es. Canto da anni ma mi blocco dal vivo…"></textarea></label>
-    <button class="btn" type="submit">Invia la richiesta</button>
-    <p class="form-note" id="form-note" role="status" aria-live="polite">Il form apre la tua email già compilata verso info@visualdesignstudio.es. Nessun dato viene salvato su questo sito.</p>
-  </form>
+<!-- CTA / PRENOTA -->
+<section class="section prenota" id="prenota" aria-labelledby="prenota-h">
+  <div class="prenota-box">
+    <div class="orb orb-c" aria-hidden="true"></div>
+    <div class="prenota-copy reveal">
+      <p class="eyebrow"><span>07</span> Iniziamo</p>
+      <h2 id="prenota-h">La prima call<br>è <em>gratuita.</em></h2>
+      <p>Raccontami in due righe il tuo obiettivo vocale. Ti rispondo personalmente per fissare giorno e ora.</p>
+      <ul class="trust"><li>Nessun impegno</li><li>Risposta personale</li><li>IT / ES</li></ul>
+    </div>
+    <form id="contact-form" class="reveal" novalidate>
+      <label>Nome <input name="nome" autocomplete="name" required placeholder="Il tuo nome"></label>
+      <label>Email <input name="email" type="email" autocomplete="email" required placeholder="tu@email.com"></label>
+      <label>Obiettivo
+        <select name="obiettivo"><option>Canto</option><option>Voce professionale</option><option>Entrambi</option><option>Non lo so ancora</option></select>
+      </label>
+      <label>Messaggio <textarea name="messaggio" rows="4" placeholder="Es. Canto da anni ma mi blocco dal vivo…"></textarea></label>
+      <button class="btn btn-big" type="submit">Invia la richiesta <span aria-hidden="true">→</span></button>
+      <p class="form-note" id="form-note" role="status" aria-live="polite">Il form apre la tua email già compilata verso info@visualdesignstudio.es. Nessun dato viene salvato su questo sito.</p>
+    </form>
+  </div>
 </section>
 </main>
+
 <footer>
+  <div class="footer-big" aria-hidden="true">VOCE VERA</div>
   <p><strong>Giuseppe Allocca</strong> · Vocal coach in formazione VEM · Sitges, Barcellona · Online IT/ES</p>
-  <p><a href="mailto:info@visualdesignstudio.es">info@visualdesignstudio.es</a> · <a href="https://visualdesignstudio.es" rel="noopener">visualdesignstudio.es</a> · <a href="https://www.linkedin.com/in/giuseppe-allocca-itechnician" rel="noopener">LinkedIn</a></p>
-  <p class="small">Immagini di sezione generate con AI; ritratto generato a partire da una foto reale. Sito Vanilla JS, PWA installabile. © <span id="year">2026</span> Giuseppe Allocca.</p>
-  <button class="btn btn-ghost" id="install-btn" hidden>Installa l’app</button>
+  <p class="footer-links"><a href="mailto:info@visualdesignstudio.es">info@visualdesignstudio.es</a><a href="https://visualdesignstudio.es" rel="noopener">visualdesignstudio.es</a><a href="https://www.linkedin.com/in/giuseppe-allocca-itechnician" rel="noopener">LinkedIn</a></p>
+  <p class="small">Immagini di sezione generate con AI; ritratto generato a partire da una foto reale. Sito Vanilla JS su base VDS Engine, PWA installabile. © <span id="year">2026</span> Giuseppe Allocca.</p>
+  <button class="btn btn-glass" id="install-btn" hidden>Installa l’app</button>
 </footer>
+
+<a class="sticky-cta" href="#prenota">Call conoscitiva gratuita <span aria-hidden="true">→</span></a>
 <script src="js/app.js" defer></script>
 </body>
 </html>

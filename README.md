@@ -52,3 +52,25 @@ python3 -m http.server 8000
 ```
 
 © Giuseppe Allocca — Visual Design Studio ES, Sitges / Barcellona.
+
+## Redesign premium — 21 dicembre 2026
+
+Riprogettazione completa dopo feedback di Pino (versione precedente troppo basica).
+Ricerca tendenze UX/UI 2025–2026 applicate:
+
+- **Dark premium cinematografico** (palco/spotlight): near-black teal, crema, oro, accento teal — direzione dei siti vocal coach premium (es. analisi Wix del sito di Meryem Barbet: fondo quasi nero, oro corsivo, ritratto protagonista).
+- **Tipografia espressiva enorme** con parole chiave in serif corsivo oro (huge/kinetic typography 2025–2026), gerarchia editoriale numerata 01–07.
+- **Hero immersivo full-viewport** con foto a tutto schermo, gradienti mesh/orb, waveform audio animata, parallasse leggero.
+- **Bento grid reattiva** con spotlight al cursore, tile oro citazione, contatori animati.
+- **Motion narrative**: scroll reveal IntersectionObserver, marquee, micro-interazioni (tilt 3D card, bottoni magnetici, glow cursore, progress bar), tutto vanilla, `prefers-reduced-motion` rispettato.
+- **Glassmorphism raffinato** confinato a nav pill, badge e card flottanti (best practice 2026: glass solo su layer flottanti, fallback solido).
+- **Conversione**: CTA sticky mobile, CTA ripetute, form in box premium, social proof onesta (nessuna testimonianza inventata).
+
+Fonti ricerca:
+- https://www.wix.com/explore/websites/site/meryem-barbet
+- https://github.com/halidsaglam/saglitzdesign-mcp/blob/HEAD/knowledge/design-languages/web-trends-2026.md
+- https://github.com/arimaML/universal-design/blob/HEAD/design-core/references/trends-2026-Q3.md
+- https://github.com/primo737/agents/blob/HEAD/skills/jan-mraz-design-trends/SKILL.md
+
+QA redesign: screenshot Chromium/Playwright a 7 breakpoint (360–1440), overflow 0, console pulita,
+Lighthouse locale: Performance 93, Accessibilità 100, Best Practices 100, SEO 100, LCP 0,9 s, CLS 0.

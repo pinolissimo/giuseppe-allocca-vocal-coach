@@ -1,5 +1,5 @@
-const CACHE="vocal-coach-v1";
-const CORE=[".","index.html","css/style.css","js/app.js","manifest.webmanifest","assets/hero-960.svg","assets/icon-192.svg","assets/icon-512.svg"];
+const CACHE="vocal-coach-v3-redesign";
+const CORE=[".","index.html","css/style.css","js/app.js","manifest.webmanifest","assets/hero-960.svg","assets/icon-192.png","assets/icon-512.png","assets/icon-192.svg","assets/icon-512.svg"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener("fetch",e=>{
