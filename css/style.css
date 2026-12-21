@@ -420,3 +420,14 @@ body.anim-paused .wave i,body.anim-paused .marquee-track,body.anim-paused .tile-
 .btn-whatsapp{background:#25d366;color:#062e1a;box-shadow:0 14px 34px rgba(37,211,102,.28)}
 .btn-whatsapp:hover{box-shadow:0 20px 44px rgba(37,211,102,.38)}
 @media(min-width:640px){.form-actions{grid-template-columns:1.2fr .8fr}}
+
+/* Struttura accorciata: fusioni */
+.section-intro{max-width:46rem;color:var(--muted);font-size:1.08rem;margin:0 0 1.6rem}
+.metodo-extra{grid-column:1/-1}
+.metodo-extra h3{font-size:clamp(1.7rem,3.4vw,2.4rem);margin:0 0 1.2rem}
+.metodo-extra h3 em{color:var(--gold)}
+.segnali{margin:1.4rem 0 0;color:var(--muted);max-width:62rem}
+.segnali strong{color:var(--cream)}
+.segnali a{color:var(--gold);font-weight:750}
+
+html{overflow-x:clip}
