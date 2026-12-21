@@ -86,3 +86,11 @@ Da questi riferimenti sono state generate versioni professionali fotorealistiche
 ## Prototipo privato commerciale
 
 Versione definitiva simulata richiesta da Pino per anteprima privata: copy da vocal coach certificato VEM con abilitazione europea e prezzi indicativi. **Non è una certificazione reale allo stato attuale** (formazione in corso, certificazione prevista ~settembre 2027). Pagina marcata con banner visibile “Prototipo privato — contenuti simulati, non pubblicare”, meta `noindex,nofollow,noarchive` e `robots.txt` con `Disallow: /`.
+
+## Audit professionale — 21 dicembre 2026
+Audit completo e miglioramenti implementati: dettaglio in `AUDIT.md`.
+In sintesi: PWA riparata (icone PNG 404 rimossi da manifest/SW), contenuti visibili senza JS,
+menu mobile accessibile, prezzi chiari con card "cosa include", form validato accessibile,
+lead magnet gratuito, FAQ obiezioni, SW network-first, content-visibility e animazioni
+ottimizzate. Lighthouse locale: mobile Performance 72→82, TBT 1.930→730 ms, peso 189→90 KiB;
+desktop 100/100/100, LCP 0,3 s, CLS 0. SEO 69 voluto (noindex prototipo).

@@ -9,7 +9,7 @@ document.getElementById("year").textContent = new Date().getFullYear();
 const wave = document.getElementById("wave");
 if (wave) {
   const frag = document.createDocumentFragment();
-  for (let i = 0; i < 72; i++) {
+  for (let i = 0; i < 44; i++) {
     const bar = document.createElement("i");
     const h = 22 + Math.abs(Math.sin(i * 0.55)) * 68 + (i % 7) * 2;
     bar.style.height = Math.min(h, 100) + "%";
@@ -70,7 +70,7 @@ if (matchMedia("(pointer:fine)").matches && !reduced) {
   const glow = document.getElementById("glow");
   addEventListener("pointermove", (e) => {
     glow.style.opacity = "1";
-    glow.style.left = e.clientX + "px"; glow.style.top = e.clientY + "px";
+    glow.style.transform = `translate(${e.clientX}px,${e.clientY}px) translate(-50%,-50%)`;
   }, { passive: true });
   document.querySelectorAll(".tile").forEach((tile) => {
     tile.addEventListener("pointermove", (e) => {
@@ -98,20 +98,65 @@ if (matchMedia("(pointer:fine)").matches && !reduced) {
   });
 }
 
-/* Form mailto */
+/* Form mailto con validazione accessibile */
 const form = document.getElementById("contact-form");
+const note = document.getElementById("form-note");
+function setError(input, errId, bad) {
+  input.setAttribute("aria-invalid", bad ? "true" : "false");
+  const err = document.getElementById(errId);
+  if (err) err.hidden = !bad;
+  return !bad;
+}
 form.addEventListener("submit", (e) => {
   e.preventDefault();
   const d = new FormData(form);
   const nome = String(d.get("nome") || "").trim();
   const email = String(d.get("email") || "").trim();
-  if (!nome || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
-    document.getElementById("form-note").textContent = "Controlla nome ed email: servono per poterti rispondere.";
+  const okNome = setError(form.elements.nome, "err-nome", !nome);
+  const okEmail = setError(form.elements.email, "err-email", !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email));
+  const okCons = setError(form.elements.consenso, "err-consenso", !form.elements.consenso.checked);
+  if (!okNome || !okEmail || !okCons) {
+    note.textContent = "Controlla i campi evidenziati: servono per poterti rispondere.";
+    form.querySelector('[aria-invalid="true"]')?.focus();
     return;
   }
-  const body = `Nome: ${nome}\nEmail: ${email}\nObiettivo: ${d.get("obiettivo")}\n\n${d.get("messaggio") || ""}`;
+  const body = `Nome: ${nome}\nEmail: ${email}\nTelefono/WhatsApp: ${d.get("telefono") || "-"}\nObiettivo: ${d.get("obiettivo")}\nOrario preferito: ${d.get("orario")}\n\n${d.get("messaggio") || ""}`;
+  note.textContent = "Perfetto, " + nome.split(" ")[0] + ": apro la tua email già compilata. Premi invio e ti rispondo personalmente entro 48 ore.";
   location.href = `mailto:info@visualdesignstudio.es?subject=${encodeURIComponent("Call conoscitiva vocal coaching — " + nome)}&body=${encodeURIComponent(body)}`;
 });
+["nome","email","consenso"].forEach((n)=>form.elements[n].addEventListener("input",()=>{
+  form.elements[n].removeAttribute("aria-invalid");
+  const err=document.getElementById("err-"+n); if(err) err.hidden=true;
+}));
+/* CTA servizi: preseleziona obiettivo */
+document.querySelectorAll("[data-goal]").forEach((a)=>a.addEventListener("click",()=>{
+  const sel=form.elements.obiettivo;
+  [...sel.options].forEach((o)=>{ if(o.text===a.dataset.goal) sel.value=o.value||o.text; });
+}));
+/* Menu mobile */
+const menuBtn=document.getElementById("menu-btn"), mobileMenu=document.getElementById("mobile-menu");
+function setMenu(open){
+  menuBtn.setAttribute("aria-expanded",String(open));
+  menuBtn.setAttribute("aria-label",open?"Chiudi il menu":"Apri il menu");
+  mobileMenu.hidden=!open;
+}
+menuBtn.addEventListener("click",()=>setMenu(mobileMenu.hidden));
+mobileMenu.querySelectorAll("a").forEach((a)=>a.addEventListener("click",()=>setMenu(false)));
+addEventListener("keydown",(e)=>{if(e.key==="Escape"&&!mobileMenu.hidden){setMenu(false);menuBtn.focus();}});
+/* Nav attiva + sticky CTA nascosta vicino a prenota/footer */
+const navLinks=[...document.querySelectorAll(".nav-links a")];
+const secIO=new IntersectionObserver((es)=>{
+  for(const e of es) if(e.isIntersecting){
+    navLinks.forEach((a)=>a.toggleAttribute("aria-current",a.getAttribute("href")==="#"+e.target.id));
+    navLinks.forEach((a)=>{if(a.getAttribute("href")==="#"+e.target.id)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current");});
+  }
+},{rootMargin:"-40% 0px -55% 0px"});
+["metodo","servizi","chi-sono","faq"].forEach((id)=>{const s=document.getElementById(id);if(s)secIO.observe(s);});
+const hideIO=new IntersectionObserver((es)=>{
+  for(const e of es) sticky?.classList.toggle("near-end",e.isIntersecting);
+},{threshold:0.12});
+["prenota"].forEach((id)=>{const s=document.getElementById(id);if(s)hideIO.observe(s);});
+const foot=document.querySelector("footer"); if(foot) hideIO.observe(foot);
 
 /* PWA install */
 let deferred;
@@ -122,3 +167,9 @@ installBtn.addEventListener("click", async () => {
   deferred.prompt(); await deferred.userChoice; deferred = null; installBtn.hidden = true;
 });
 if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+
+/* Pausa animazioni decorative fuori schermo (TBT/batteria) */
+const animIO=new IntersectionObserver((es)=>{
+  for(const e of es) document.body.classList.toggle("anim-paused",!e.isIntersecting && e.target.classList.contains("hero"));
+},{threshold:0.02});
+const heroEl=document.querySelector(".hero"); if(heroEl) animIO.observe(heroEl);

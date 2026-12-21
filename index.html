@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>[Prototipo privato] Giuseppe Allocca — Vocal Coach certificato VEM | Canto e voce professionale a Sitges, Barcellona e online</title>
-<meta name="description" content="[Prototipo privato, contenuti simulati] Percorso di vocal coaching con Giuseppe Allocca (Pino), cantante e vocal coach certificato con metodo VEM, abilitazione europea. Lezioni di canto e voce parlata online in italiano e spagnolo, a Sitges e Barcellona. Prenota una call conoscitiva gratuita.">
+<title>[Prototipo privato] Giuseppe Allocca — Vocal Coach VEM | Canto e voce professionale online</title>
+<script>document.documentElement.classList.add("js")</script>
+<meta name="description" content="[Prototipo privato, contenuti simulati] Vocal coaching con Giuseppe Allocca (Pino): canto e voce professionale online in italiano e spagnolo, Sitges e Barcellona. Prima call conoscitiva gratuita di 20 minuti.">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="theme-color" content="#071416">
 <link rel="canonical" href="https://pinolissimo.github.io/giuseppe-allocca-vocal-coach/">
@@ -12,15 +13,21 @@
 <meta property="og:locale" content="it_IT">
 <meta property="og:title" content="Giuseppe Allocca — Vocal Coach certificato VEM">
 <meta property="og:description" content="La tua voce è già lì. Impariamo a farla uscire. Canto, voce professionale e comunicazione, online in italiano e spagnolo.">
-<meta property="og:image" content="assets/hero-pino-960.svg">
+<meta property="og:url" content="https://pinolissimo.github.io/giuseppe-allocca-vocal-coach/">
+<meta property="og:image" content="https://pinolissimo.github.io/giuseppe-allocca-vocal-coach/assets/hero-pino-960.svg">
+<meta name="twitter:image" content="https://pinolissimo.github.io/giuseppe-allocca-vocal-coach/assets/hero-pino-960.svg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="assets/icon-192.svg" sizes="192x192" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.svg">
 <link rel="preload" as="image" href="assets/hero-pino-960.svg" imagesrcset="assets/hero-pino-640.svg 640w, assets/hero-pino-960.svg 960w, assets/hero-pino-1600.svg 1600w" imagesizes="100vw" fetchpriority="high">
 <link rel="stylesheet" href="css/style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Giuseppe Allocca","alternateName":"Pino Allocca","jobTitle":"Vocal coach certificato (metodo VEM)","description":"Cantante e vocal coach certificato VEM con abilitazione europea (contenuto simulato per prototipo privato). Lezioni di canto e voce professionale online in italiano e spagnolo.","email":"info@visualdesignstudio.es","url":"https://pinolissimo.github.io/giuseppe-allocca-vocal-coach/","address":{"@type":"PostalAddress","addressLocality":"Sitges","addressRegion":"Barcellona","addressCountry":"ES"},"image":"https://pinolissimo.github.io/giuseppe-allocca-vocal-coach/assets/ritratto-pino-960.svg","knowsLanguage":["it","es","en"]}
+{"@context":"https://schema.org","@graph":[
+{"@type":"Person","@id":"#pino","name":"Giuseppe Allocca","alternateName":"Pino Allocca","jobTitle":"Vocal coach certificato (metodo VEM)","description":"Cantante e vocal coach certificato VEM con abilitazione europea (contenuto simulato per prototipo privato).","email":"info@visualdesignstudio.es","url":"https://pinolissimo.github.io/giuseppe-allocca-vocal-coach/","address":{"@type":"PostalAddress","addressLocality":"Sitges","addressRegion":"Barcellona","addressCountry":"ES"},"image":"https://pinolissimo.github.io/giuseppe-allocca-vocal-coach/assets/ritratto-pino-960.svg","knowsLanguage":["it","es","en"]},
+{"@type":"Service","name":"Vocal coaching — canto e voce professionale","provider":{"@id":"#pino"},"areaServed":["Sitges","Barcellona","Online"],"availableLanguage":["it","es"],"offers":[{"@type":"Offer","name":"Call conoscitiva","price":"0","priceCurrency":"EUR"},{"@type":"Offer","name":"Lezione di canto 50 minuti","price":"45","priceCurrency":"EUR"},{"@type":"Offer","name":"Sessione voce professionale 50 minuti","price":"50","priceCurrency":"EUR"}]},
+{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Devo già saper cantare?","acceptedAnswer":{"@type":"Answer","text":"No. Partiamo da dove sei: principianti, cantanti amatoriali e professionisti della voce parlata."}},{"@type":"Question","name":"Quanto costa?","acceptedAnswer":{"@type":"Answer","text":"La prima call conoscitiva di 20 minuti è gratuita. Le lezioni partono da 45 euro."}}]}
+]}
 </script>
 </head>
 <body>
@@ -36,10 +43,14 @@
       <span>Giuseppe&nbsp;Allocca<small>vocal coach certificato VEM</small></span>
     </a>
     <div class="nav-links">
-      <a href="#metodo">Metodo</a><a href="#servizi">Servizi</a><a href="#chi-sono">Chi sono</a><a href="#faq">FAQ</a>
+      <a href="#metodo">Metodo</a><a href="#servizi">Servizi e prezzi</a><a href="#chi-sono">Chi sono</a><a href="#faq">FAQ</a>
     </div>
     <a class="btn btn-nav" href="#prenota">Call gratuita <span aria-hidden="true">↗</span></a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Apri il menu"><span></span><span></span></button>
   </nav>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <a href="#metodo">Metodo</a><a href="#servizi">Servizi e prezzi</a><a href="#chi-sono">Chi sono</a><a href="#faq">FAQ</a><a href="#prenota" class="mobile-menu-cta">Prenota la call gratuita →</a>
+  </div>
 </header>
 
 <main id="main">
@@ -53,18 +64,18 @@
   <div class="hero-inner">
     <p class="eyebrow reveal"><span class="dot"></span> Vocal coaching · Canto · Voce professionale</p>
     <h1 class="reveal">La tua voce<br>è <em>già lì.</em><br><span class="h1-line2">Impariamo a<br>farla <em>uscire.</em></span></h1>
-    <p class="lead reveal">Sono <strong>Giuseppe Allocca, Pino</strong> — cantante e <strong>vocal coach certificato con il metodo VEM</strong>, con abilitazione europea. Ti accompagno a cantare e parlare con più libertà, sicurezza e verità.</p>
+    <p class="lead reveal">Sono <strong>Giuseppe Allocca, Pino</strong> — cantante e <strong>vocal coach certificato con il metodo VEM</strong>, con abilitazione europea. Ti accompagno a cantare e parlare con più libertà, sicurezza e verità — con un piano chiaro, esercizi sostenibili e progressi che si ascoltano.</p>
     <div class="cta-row reveal">
       <a class="btn btn-big magnetic" href="#prenota">Prenota la call gratuita <span aria-hidden="true">→</span></a>
       <a class="btn btn-glass magnetic" href="#metodo">Scopri il percorso</a>
     </div>
     <ul class="trust reveal">
-      <li>Online IT / ES</li><li>Sitges · Barcellona</li><li>Prima call senza impegno</li>
+      <li>Call gratuita di 20 minuti</li><li>Online in italiano e spagnolo</li><li>Sitges · Barcellona</li><li>Nessun impegno</li>
     </ul>
   </div>
   <div class="hero-foot" aria-hidden="true">
     <div class="wave" id="wave"></div>
-    <span class="scroll-hint">Scorri</span>
+    <a class="scroll-hint" href="#metodo" aria-label="Scorri alla sezione metodo">Scorri ↓</a>
   </div>
   <p class="hero-credit">Ritratto professionale generato con AI dalle foto reali di Pino</p>
 </section>
@@ -102,8 +113,8 @@
       <p class="tile-sign">— Pino</p>
     </article>
     <article class="tile tile-stat reveal">
-      <strong><span data-count="20">0</span>+</strong>
-      <p>anni di ascolto e lavoro con le persone nell’assistenza tecnica</p>
+      <strong>1:1</strong>
+      <p>percorso personale, costruito sulla tua voce e sul tuo obiettivo — mai lezioni fotocopia</p>
     </article>
     <article class="tile tile-stat reveal">
       <strong>IT · ES</strong>
@@ -146,31 +157,36 @@
         <span class="service-tag">Per cantanti</span>
         <h3>Canto</h3>
         <p>Per chi canta per passione o si esibisce: intonazione, estensione, timbro, interpretazione e presenza scenica.</p>
-        <p class="price">Lezione singola da €45 · pacchetti su misura</p>
-        <a class="service-link" href="#prenota">Inizia da qui <span aria-hidden="true">→</span></a>
+        <ul class="includes"><li>Lezione 1:1 di 50 minuti</li><li>Esercizi registrati per casa</li><li>Feedback su un brano a scelta</li></ul>
+        <p class="price">€45 <span>/ lezione · pacchetti da €160</span></p>
+        <a class="service-link" href="#prenota" data-goal="Canto">Prenota per il canto <span aria-hidden="true">→</span></a>
       </div>
     </article>
-    <article class="service reveal" data-tilt>
+    <article class="service service-featured reveal" data-tilt>
+      <span class="service-badge">Più richiesto</span>
       <figure><img src="assets/lezione-pino-720.svg" srcset="assets/lezione-pino-720.svg 720w, assets/lezione-pino-1200.svg 1200w" sizes="(max-width:768px) 100vw, 33vw" width="720" height="540" loading="lazy" decoding="async" alt="Giuseppe Allocca durante una lezione di vocal coaching online, con laptop, microfono e pianoforte (immagine generata con AI da foto reali)"></figure>
       <div class="service-body">
         <span class="service-tag">Per professionisti</span>
         <h3>Voce professionale</h3>
         <p>Per insegnanti, speaker, venditori e chi vive di call: voce chiara, resistente e credibile, senza affaticamento.</p>
-        <p class="price">Sessioni da €50 · percorsi per team</p>
-        <a class="service-link" href="#prenota">Inizia da qui <span aria-hidden="true">→</span></a>
+        <ul class="includes"><li>Sessione 1:1 di 50 minuti</li><li>Igiene e resistenza vocale</li><li>Simulazione presentazioni e call</li></ul>
+        <p class="price">€50 <span>/ sessione · team su preventivo</span></p>
+        <a class="service-link" href="#prenota" data-goal="Voce professionale">Prenota per la voce professionale <span aria-hidden="true">→</span></a>
       </div>
     </article>
     <article class="service reveal" data-tilt>
-      <figure><img src="assets/respiro-720.svg" srcset="assets/respiro-720.svg 720w, assets/respiro-1200.svg 1200w" sizes="(max-width:768px) 100vw, 33vw" width="720" height="540" loading="lazy" decoding="async" alt="Esercizio di respirazione e consapevolezza vocale"></figure>
+      <figure><img src="assets/online-720.svg" srcset="assets/online-720.svg 720w, assets/online-1200.svg 1200w" sizes="(max-width:768px) 100vw, 33vw" width="720" height="540" loading="lazy" decoding="async" alt="Lezione di vocal coaching online in videochiamata"></figure>
       <div class="service-body">
         <span class="service-tag">Ovunque tu sia</span>
-        <h3>Online, senza confini</h3>
-        <p>Lezioni in videochiamata in italiano o spagnolo, con esercizi registrati e piano di pratica settimanale.</p>
-        <p class="price">Call conoscitiva gratuita · lezioni da €40</p>
-        <a class="service-link" href="#prenota">Inizia da qui <span aria-hidden="true">→</span></a>
+        <h3>Percorso online, 6 settimane</h3>
+        <p>Il percorso completo in videochiamata, in italiano o spagnolo: obiettivo, pratica guidata e verifica dei progressi.</p>
+        <ul class="includes"><li>6 lezioni 1:1 di 50 minuti</li><li>Piano di pratica settimanale</li><li>Registrazione di controllo finale</li></ul>
+        <p class="price">€249 <span>/ percorso · oppure 2 rate da €129</span></p>
+        <a class="service-link" href="#prenota" data-goal="Percorso online 6 settimane">Inizia il percorso <span aria-hidden="true">→</span></a>
       </div>
     </article>
   </div>
+<p class="pricing-note reveal">Prezzi indicativi del prototipo, IVA inclusa dove applicabile. La call conoscitiva è sempre gratuita: se non è il percorso giusto per te, te lo dico in call — senza pressioni.</p>
 </section>
 
 <!-- PASSI -->
@@ -215,7 +231,11 @@
     <details class="reveal"><summary>Sei un vocal coach certificato VEM?<span aria-hidden="true">+</span></summary><p>Sì: vocal coach certificato con metodo VEM e abilitazione europea. In call ti racconto formazione, approccio e percorso più adatto al tuo obiettivo.</p></details>
     <details class="reveal"><summary>Le lezioni sono online o in presenza?<span aria-hidden="true">+</span></summary><p>Principalmente online, in italiano e spagnolo. A Sitges e nell’area di Barcellona possiamo valutare incontri in presenza.</p></details>
     <details class="reveal"><summary>Devo già saper cantare?<span aria-hidden="true">+</span></summary><p>No. Partiamo da dove sei: principianti assoluti, cantanti amatoriali e professionisti della voce parlata.</p></details>
-    <details class="reveal"><summary>Quanto costa?<span aria-hidden="true">+</span></summary><p>La prima call conoscitiva è gratuita e senza impegno. Le lezioni partono da €40; pacchetti e percorsi per team vengono definiti in call in modo trasparente.</p></details>
+    <details class="reveal"><summary>Quanto costa?<span aria-hidden="true">+</span></summary><p>La prima call conoscitiva è gratuita e senza impegno. Le lezioni singole partono da €45, il percorso online di 6 settimane costa €249 (anche in 2 rate). Percorsi per team su preventivo, sempre definito prima di iniziare.</p></details>
+    <details class="reveal"><summary>In quanto tempo vedo risultati?<span aria-hidden="true">+</span></summary><p>Dipende dal punto di partenza e dalla pratica. In genere i primi cambiamenti — respiro, stabilità, meno fatica — si ascoltano in 4–6 settimane di lavoro costante. In call definiamo un traguardo realistico e come misurarlo.</p></details>
+    <details class="reveal"><summary>Con che frequenza ci vediamo?<span aria-hidden="true">+</span></summary><p>Di solito una lezione a settimana, con 10–15 minuti di pratica al giorno. Frequenza e orari li concordiamo insieme, anche la sera.</p></details>
+    <details class="reveal"><summary>Posso spostare o annullare una lezione?<span aria-hidden="true">+</span></summary><p>Sì: con almeno 24 ore di preavviso la lezione si sposta senza costi. Sotto le 24 ore viene conteggiata, salvo emergenze vere.</p></details>
+    <details class="reveal"><summary>Le lezioni vengono registrate?<span aria-hidden="true">+</span></summary><p>Solo con il tuo consenso esplicito, e le registrazioni restano tue. Nessun materiale viene pubblicato senza il tuo permesso scritto.</p></details>
     <details class="reveal"><summary>Che attrezzatura serve online?<span aria-hidden="true">+</span></summary><p>Un computer o telefono con webcam, cuffie e una stanza tranquilla. Se hai un microfono, meglio; altrimenti iniziamo con quello che hai.</p></details>
   </div>
 </section>
@@ -228,17 +248,28 @@
       <p class="eyebrow"><span>07</span> Iniziamo</p>
       <h2 id="prenota-h">La prima call<br>è <em>gratuita.</em></h2>
       <p>Raccontami in due righe il tuo obiettivo vocale. Ti rispondo personalmente per fissare giorno e ora.</p>
-      <ul class="trust"><li>Nessun impegno</li><li>Risposta personale</li><li>IT / ES</li></ul>
+      <ul class="trust"><li>20 minuti, nessun impegno</li><li>Risposta personale entro 48 ore</li><li>IT / ES</li></ul>
+      <div class="call-agenda">
+        <h3>Cosa succede nella call</h3>
+        <ol><li>Ascolto la tua voce e il tuo obiettivo</li><li>Ti dico con onestà se e come posso aiutarti</li><li>Se ha senso, definiamo piano, tempi e prezzo</li></ol>
+        <a class="lead-magnet" href="assets/check-vocale.txt" download>↓ Scarica gratis il Check vocale in 5 minuti</a>
+      </div>
     </div>
-    <form id="contact-form" class="reveal" novalidate>
-      <label>Nome <input name="nome" autocomplete="name" required placeholder="Il tuo nome"></label>
-      <label>Email <input name="email" type="email" autocomplete="email" required placeholder="tu@email.com"></label>
+    <form id="contact-form" class="reveal" novalidate aria-describedby="form-note">
+      <label>Nome * <input name="nome" autocomplete="name" required placeholder="Il tuo nome" aria-describedby="err-nome"><span class="field-error" id="err-nome" hidden>Dimmi come ti chiami.</span></label>
+      <label>Email * <input name="email" type="email" autocomplete="email" required placeholder="tu@email.com" aria-describedby="err-email"><span class="field-error" id="err-email" hidden>Serve un’email valida per risponderti.</span></label>
+      <label>Telefono / WhatsApp <span class="optional">(facoltativo)</span> <input name="telefono" type="tel" autocomplete="tel" placeholder="+34 …"></label>
       <label>Obiettivo
-        <select name="obiettivo"><option>Canto</option><option>Voce professionale</option><option>Entrambi</option><option>Non lo so ancora</option></select>
+        <select name="obiettivo"><option>Canto</option><option>Voce professionale</option><option>Percorso online 6 settimane</option><option>Entrambi</option><option>Non lo so ancora</option></select>
       </label>
-      <label>Messaggio <textarea name="messaggio" rows="4" placeholder="Es. Canto da anni ma mi blocco dal vivo…"></textarea></label>
-      <button class="btn btn-big" type="submit">Invia la richiesta <span aria-hidden="true">→</span></button>
-      <p class="form-note" id="form-note" role="status" aria-live="polite">Il form apre la tua email già compilata verso info@visualdesignstudio.es. Nessun dato viene salvato su questo sito.</p>
+      <label class="full">Quando preferisci la call?
+        <select name="orario"><option>Mattina</option><option>Pomeriggio</option><option>Sera</option><option>Indifferente</option></select>
+      </label>
+      <label class="full">Messaggio <textarea name="messaggio" rows="4" placeholder="Es. Canto da anni ma mi blocco dal vivo…"></textarea></label>
+      <label class="consent full"><input type="checkbox" name="consenso" required aria-describedby="err-consenso"> <span>Ho letto e accetto che i miei dati siano usati solo per ricontattarmi. *</span></label>
+      <span class="field-error full" id="err-consenso" hidden>Serve il consenso per poterti ricontattare.</span>
+      <button class="btn btn-big full" type="submit">Richiedi la call gratuita <span aria-hidden="true">→</span></button>
+      <p class="form-note full" id="form-note" role="status" aria-live="polite">Il form apre la tua email già compilata verso info@visualdesignstudio.es. Nessun dato viene salvato su questo sito. Preferisci scrivere tu? <a href="mailto:info@visualdesignstudio.es">info@visualdesignstudio.es</a> · <a href="https://wa.me/34646457747" rel="noopener">WhatsApp</a></p>
     </form>
   </div>
 </section>
@@ -248,7 +279,7 @@
   <div class="footer-big" aria-hidden="true">VOCE VERA</div>
   <p><strong>Giuseppe Allocca</strong> · Vocal coach certificato VEM · Sitges, Barcellona · Online IT/ES</p>
   <p class="footer-links"><a href="mailto:info@visualdesignstudio.es">info@visualdesignstudio.es</a><a href="https://visualdesignstudio.es" rel="noopener">visualdesignstudio.es</a><a href="https://www.linkedin.com/in/giuseppe-allocca-itechnician" rel="noopener">LinkedIn</a></p>
-  <p class="small">Ritratti professionali generati con AI a partire da foto reali di Giuseppe; immagini microfono e respiro generate con AI. Sito Vanilla JS su base VDS Engine, PWA installabile. © <span id="year">2026</span> Giuseppe Allocca.</p>
+  <p class="small">Prototipo privato: contenuti simulati, non pubblicare. Ritratti professionali generati con AI a partire da foto reali di Giuseppe; immagini microfono e respiro generate con AI. Sito Vanilla JS su base VDS Engine, PWA installabile. © <span id="year">2026</span> Giuseppe Allocca.</p>
   <button class="btn btn-glass" id="install-btn" hidden>Installa l’app</button>
 </footer>
 
