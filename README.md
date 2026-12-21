@@ -74,3 +74,15 @@ Fonti ricerca:
 
 QA redesign: screenshot Chromium/Playwright a 7 breakpoint (360–1440), overflow 0, console pulita,
 Lighthouse locale: Performance 93, Accessibilità 100, Best Practices 100, SEO 100, LCP 0,9 s, CLS 0.
+
+
+## Identità visiva professionale — 21 dicembre 2026
+
+Pino ha fornito 10 foto reali come riferimento identità. Selezionate: blazer crema/occhiali (professionale), luce dorata (espressiva), sorriso frontale (somiglianza), pianoforte (contesto musicale). Escluse dal sito pubblico: foto con altra persona riconoscibile, occhiali da sole e abiti casual/brand evidenti.
+
+Da questi riferimenti sono state generate versioni professionali fotorealistiche dichiarate AI in pagina: hero in blazer teal in studio vocale premium, ritratto About in blazer crema, lezione online in giacca/camicia con microfono, laptop e pianoforte. Volto e tratti reali preservati; abiti cambiati su autorizzazione di Pino.
+
+
+## Prototipo privato commerciale
+
+Versione definitiva simulata richiesta da Pino per anteprima privata: copy da vocal coach certificato VEM con abilitazione europea e prezzi indicativi. **Non è una certificazione reale allo stato attuale** (formazione in corso, certificazione prevista ~settembre 2027). Pagina marcata con banner visibile “Prototipo privato — contenuti simulati, non pubblicare”, meta `noindex,nofollow,noarchive` e `robots.txt` con `Disallow: /`.

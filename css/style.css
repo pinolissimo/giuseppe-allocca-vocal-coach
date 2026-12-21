@@ -272,6 +272,9 @@ footer a:hover{text-decoration:underline}
   .brand small{display:none}.brand{font-size:.95rem}
   .btn-nav{padding:.55rem 1rem;font-size:.9rem}
   h1{font-size:clamp(2.7rem,13vw,3.4rem)}
-  .hero-bg img{object-position:66% 22%}
+  .hero-bg img{object-position:64% 20%}
   .hero-shade{background:linear-gradient(0deg,var(--bg) 4%,rgba(7,20,22,.55) 55%,rgba(7,20,22,.35)),linear-gradient(90deg,rgba(7,20,22,.82),rgba(7,20,22,.35))}
 }
+
+.prototype-banner{position:fixed;left:50%;transform:translateX(-50%);bottom:.8rem;z-index:300;background:#f5ecdd;color:#071416;border:2px solid var(--gold);border-radius:999px;padding:.45rem 1rem;font-size:.78rem;font-weight:900;letter-spacing:.02em;box-shadow:0 14px 40px rgba(0,0,0,.5);white-space:nowrap;max-width:calc(100vw - 1rem);overflow:hidden;text-overflow:ellipsis}
+@media(max-width:639px){.prototype-banner{bottom:5.2rem;font-size:.72rem}}
