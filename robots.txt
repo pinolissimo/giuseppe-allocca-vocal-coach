@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pinolissimo.github.io/giuseppe-allocca-vocal-coach/sitemap.xml

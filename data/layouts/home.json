@@ -1,0 +1,1 @@
+{"sections":[{"component":"vds-navbar"},{"id":"home","component":"vds-hero","props":{"title":"La tua voce è già lì","subtitle":"Vocal coach in formazione VEM"}},{"id":"metodo","component":"vds-features"},{"id":"servizi","component":"vds-pricing"},{"id":"faq","component":"vds-faq"},{"id":"prenota","component":"vds-cta-block"},{"component":"vds-footer"}]}
