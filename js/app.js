@@ -25,7 +25,7 @@ if (track) track.innerHTML += track.innerHTML;
 /* Scroll reveal */
 const io = new IntersectionObserver((entries) => {
   for (const e of entries) if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
-}, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+}, { threshold: 0.01, rootMargin: "0px 0px 18% 0px" });
 document.querySelectorAll(".reveal").forEach((el, i) => {
   el.style.transitionDelay = reduced ? "0s" : Math.min((i % 4) * 0.08, 0.24) + "s";
   io.observe(el);
@@ -151,7 +151,7 @@ const secIO=new IntersectionObserver((es)=>{
     navLinks.forEach((a)=>{if(a.getAttribute("href")==="#"+e.target.id)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current");});
   }
 },{rootMargin:"-40% 0px -55% 0px"});
-["metodo","servizi","chi-sono","faq"].forEach((id)=>{const s=document.getElementById(id);if(s)secIO.observe(s);});
+["per-chi","metodo","percorso-6","servizi","chi-sono","faq"].forEach((id)=>{const s=document.getElementById(id);if(s)secIO.observe(s);});
 const hideIO=new IntersectionObserver((es)=>{
   for(const e of es) sticky?.classList.toggle("near-end",e.isIntersecting);
 },{threshold:0.12});
@@ -173,3 +173,11 @@ const animIO=new IntersectionObserver((es)=>{
   for(const e of es) document.body.classList.toggle("anim-paused",!e.isIntersecting && e.target.classList.contains("hero"));
 },{threshold:0.02});
 const heroEl=document.querySelector(".hero"); if(heroEl) animIO.observe(heroEl);
+
+/* Link diretto a una sezione: contenuti subito visibili */
+function revealHash(){
+  if(!location.hash) return;
+  const target=document.querySelector(location.hash);
+  target?.querySelectorAll(".reveal").forEach((el)=>el.classList.add("in"));
+}
+addEventListener("hashchange",revealHash); revealHash();
