@@ -1,7 +1,7 @@
-/* SW v7: network-first navigazioni (mai contenuti congelati),
+/* SW v8: network-first navigazioni (mai contenuti congelati),
    stale-while-revalidate asset, solo risposte OK same-origin in cache.
    Icone PNG 192/512 nel repo per installabilita PWA Android/iOS. */
-const CACHE="vocal-coach-v7-pwa";
+const CACHE="vocal-coach-v8-float";
 const CORE=[".","index.html","css/style.css","js/app.js","manifest.webmanifest","assets/hero-pino-960.svg","assets/icon-192.png","assets/icon-512.png","assets/icon-192.svg","assets/icon-512.svg","assets/check-vocale.txt"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});

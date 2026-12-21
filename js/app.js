@@ -181,3 +181,11 @@ function revealHash(){
   target?.querySelectorAll(".reveal").forEach((el)=>el.classList.add("in"));
 }
 addEventListener("hashchange",revealHash); revealHash();
+
+/* Torna su: appare dopo lo scroll, ritorno morbido */
+const toTop=document.getElementById("to-top");
+if(toTop){
+  const toggleToTop=()=>{const show=scrollY>Math.min(700,innerHeight*.85);toTop.hidden=false;toTop.classList.toggle("show",show);toTop.tabIndex=show?0:-1;toTop.setAttribute("aria-hidden",String(!show));};
+  addEventListener("scroll",toggleToTop,{passive:true});toggleToTop();
+  toTop.addEventListener("click",()=>scrollTo({top:0,behavior:reduced?"auto":"smooth"}));
+}
