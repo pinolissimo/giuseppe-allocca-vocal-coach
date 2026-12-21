@@ -338,7 +338,7 @@
     </div>
     <form id="contact-form" class="reveal" novalidate aria-describedby="form-note">
       <label>Nome * <input name="nome" autocomplete="name" required placeholder="Il tuo nome" aria-describedby="err-nome"><span class="field-error" id="err-nome" hidden>Dimmi come ti chiami.</span></label>
-      <label>Email * <input name="email" type="email" autocomplete="email" required placeholder="tu@email.com" aria-describedby="err-email"><span class="field-error" id="err-email" hidden>Serve un’email valida per risponderti.</span></label>
+      <label>Email <span class="optional">(solo per invio via email)</span> <input name="email" type="email" autocomplete="email" required placeholder="tu@email.com" aria-describedby="err-email"><span class="field-error" id="err-email" hidden>Serve un’email valida per risponderti.</span></label>
       <label>Telefono / WhatsApp <span class="optional">(facoltativo)</span> <input name="telefono" type="tel" autocomplete="tel" placeholder="+34 …"></label>
       <label>Obiettivo
         <select name="obiettivo"><option>Canto</option><option>Voce professionale</option><option>Percorso online 6 settimane</option><option>Entrambi</option><option>Non lo so ancora</option></select>
@@ -349,8 +349,11 @@
       <label class="full">Messaggio <textarea name="messaggio" rows="4" placeholder="Es. Canto da anni ma mi blocco dal vivo…"></textarea></label>
       <label class="consent full"><input type="checkbox" name="consenso" required aria-describedby="err-consenso"> <span>Ho letto e accetto che i miei dati siano usati solo per ricontattarmi. *</span></label>
       <span class="field-error full" id="err-consenso" hidden>Serve il consenso per poterti ricontattare.</span>
-      <button class="btn btn-big full" type="submit">Richiedi la call gratuita <span aria-hidden="true">→</span></button>
-      <p class="form-note full" id="form-note" role="status" aria-live="polite">Il form apre la tua email già compilata verso info@visualdesignstudio.es. Nessun dato viene salvato su questo sito. Preferisci scrivere tu? <a href="mailto:info@visualdesignstudio.es">info@visualdesignstudio.es</a> · <a href="https://wa.me/34646457747" rel="noopener">WhatsApp</a></p>
+      <div class="form-actions full">
+        <button class="btn btn-big btn-whatsapp" type="submit" data-channel="whatsapp">Invia su WhatsApp <span aria-hidden="true">→</span></button>
+        <button class="btn btn-big btn-glass" type="submit" data-channel="email">Invia via email</button>
+      </div>
+      <p class="form-note full" id="form-note" role="status" aria-live="polite">Scegli tu: il form apre WhatsApp oppure la tua email, già compilati con questi dati. Nessun dato viene salvato su questo sito.</p>
     </form>
   </div>
 </section>

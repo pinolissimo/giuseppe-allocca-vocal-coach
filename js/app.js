@@ -98,7 +98,7 @@ if (matchMedia("(pointer:fine)").matches && !reduced) {
   });
 }
 
-/* Form mailto con validazione accessibile */
+/* Form WhatsApp/email con validazione accessibile */
 const form = document.getElementById("contact-form");
 const note = document.getElementById("form-note");
 function setError(input, errId, bad) {
@@ -109,20 +109,27 @@ function setError(input, errId, bad) {
 }
 form.addEventListener("submit", (e) => {
   e.preventDefault();
+  const channel = e.submitter?.dataset.channel || "email";
   const d = new FormData(form);
   const nome = String(d.get("nome") || "").trim();
   const email = String(d.get("email") || "").trim();
   const okNome = setError(form.elements.nome, "err-nome", !nome);
-  const okEmail = setError(form.elements.email, "err-email", !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email));
+  const emailBad = channel === "email" ? !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) : (email !== "" && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email));
+  const okEmail = setError(form.elements.email, "err-email", emailBad);
   const okCons = setError(form.elements.consenso, "err-consenso", !form.elements.consenso.checked);
   if (!okNome || !okEmail || !okCons) {
     note.textContent = "Controlla i campi evidenziati: servono per poterti rispondere.";
     form.querySelector('[aria-invalid="true"]')?.focus();
     return;
   }
-  const body = `Nome: ${nome}\nEmail: ${email}\nTelefono/WhatsApp: ${d.get("telefono") || "-"}\nObiettivo: ${d.get("obiettivo")}\nOrario preferito: ${d.get("orario")}\n\n${d.get("messaggio") || ""}`;
-  note.textContent = "Perfetto, " + nome.split(" ")[0] + ": apro la tua email già compilata. Premi invio e ti rispondo personalmente entro 48 ore.";
-  location.href = `mailto:info@visualdesignstudio.es?subject=${encodeURIComponent("Call conoscitiva vocal coaching — " + nome)}&body=${encodeURIComponent(body)}`;
+  const body = `Ciao Giuseppe, sono ${nome}.\nVorrei la call conoscitiva gratuita.\nObiettivo: ${d.get("obiettivo")}\nOrario preferito: ${d.get("orario")}\nEmail: ${email || "-"}\nTelefono/WhatsApp: ${d.get("telefono") || "-"}\n\n${d.get("messaggio") || ""}`;
+  if (channel === "whatsapp") {
+    note.textContent = "Perfetto, " + nome.split(" ")[0] + ": apro WhatsApp già compilato. Premi invio e ti rispondo personalmente entro 48 ore.";
+    window.open(`https://wa.me/34646457747?text=${encodeURIComponent(body)}`, "_blank", "noopener");
+  } else {
+    note.textContent = "Perfetto, " + nome.split(" ")[0] + ": apro la tua email già compilata. Premi invio e ti rispondo personalmente entro 48 ore.";
+    location.href = `mailto:info@visualdesignstudio.es?subject=${encodeURIComponent("Call conoscitiva vocal coaching — " + nome)}&body=${encodeURIComponent(body)}`;
+  }
 });
 ["nome","email","consenso"].forEach((n)=>form.elements[n].addEventListener("input",()=>{
   form.elements[n].removeAttribute("aria-invalid");

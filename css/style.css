@@ -413,3 +413,10 @@ body.anim-paused .wave i,body.anim-paused .marquee-track,body.anim-paused .tile-
 }
 @media print{.float-btn{display:none!important}}
 @media(prefers-reduced-motion:reduce){.whatsapp-float::after{animation:none}.float-btn{transition:none}}
+
+/* Form: invio WhatsApp o email */
+.form-actions{display:grid;gap:.8rem}
+.form-actions .btn{justify-content:center;width:100%;grid-column:auto}
+.btn-whatsapp{background:#25d366;color:#062e1a;box-shadow:0 14px 34px rgba(37,211,102,.28)}
+.btn-whatsapp:hover{box-shadow:0 20px 44px rgba(37,211,102,.38)}
+@media(min-width:640px){.form-actions{grid-template-columns:1.2fr .8fr}}
